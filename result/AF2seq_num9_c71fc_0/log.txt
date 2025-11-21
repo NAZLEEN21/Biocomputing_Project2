@@ -1,0 +1,63 @@
+2025-11-20 06:14:00,099 Running on GPU
+2025-11-20 06:14:00,103 Found 6 citations for tools or databases
+2025-11-20 06:14:00,104 Query 1/1: AF2seq_num9_c71fc_0 (length 414)
+2025-11-20 06:14:00,343 Sleeping for 10s. Reason: PENDING
+2025-11-20 06:14:10,557 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:14:19,787 Sleeping for 8s. Reason: RUNNING
+2025-11-20 06:14:28,002 Sleeping for 8s. Reason: RUNNING
+2025-11-20 06:14:36,215 Sleeping for 8s. Reason: RUNNING
+2025-11-20 06:14:44,427 Sleeping for 6s. Reason: RUNNING
+2025-11-20 06:14:50,634 Sleeping for 5s. Reason: RUNNING
+2025-11-20 06:14:55,846 Sleeping for 5s. Reason: RUNNING
+2025-11-20 06:15:01,057 Sleeping for 8s. Reason: RUNNING
+2025-11-20 06:15:09,265 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:15:18,472 Sleeping for 5s. Reason: RUNNING
+2025-11-20 06:15:23,686 Sleeping for 7s. Reason: RUNNING
+2025-11-20 06:15:30,900 Sleeping for 6s. Reason: RUNNING
+2025-11-20 06:15:37,105 Sleeping for 6s. Reason: RUNNING
+2025-11-20 06:15:43,320 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:15:52,539 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:16:01,751 Sleeping for 8s. Reason: RUNNING
+2025-11-20 06:16:09,962 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:16:19,187 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:16:28,413 Sleeping for 9s. Reason: RUNNING
+2025-11-20 06:16:37,619 Sleeping for 6s. Reason: RUNNING
+2025-11-20 06:16:43,830 Sleeping for 5s. Reason: RUNNING
+2025-11-20 06:16:59,728 Setting max_seq=512, max_extra_seq=5120
+2025-11-20 06:18:33,363 alphafold2_ptm_model_1_seed_000 recycle=0 pLDDT=92.9 pTM=0.92
+2025-11-20 06:19:39,137 alphafold2_ptm_model_1_seed_000 recycle=1 pLDDT=93.8 pTM=0.926 tol=0.281
+2025-11-20 06:20:22,598 alphafold2_ptm_model_1_seed_000 recycle=2 pLDDT=94.1 pTM=0.925 tol=0.11
+2025-11-20 06:21:06,117 alphafold2_ptm_model_1_seed_000 recycle=3 pLDDT=94.4 pTM=0.927 tol=0.0747
+2025-11-20 06:21:06,118 alphafold2_ptm_model_1_seed_000 took 228.2s (3 recycles)
+2025-11-20 06:21:49,986 alphafold2_ptm_model_2_seed_000 recycle=0 pLDDT=93.2 pTM=0.925
+2025-11-20 06:22:33,498 alphafold2_ptm_model_2_seed_000 recycle=1 pLDDT=93.8 pTM=0.928 tol=0.248
+2025-11-20 06:23:17,063 alphafold2_ptm_model_2_seed_000 recycle=2 pLDDT=94.2 pTM=0.928 tol=0.0929
+2025-11-20 06:24:00,548 alphafold2_ptm_model_2_seed_000 recycle=3 pLDDT=94.6 pTM=0.93 tol=0.0594
+2025-11-20 06:24:00,549 alphafold2_ptm_model_2_seed_000 took 174.1s (3 recycles)
+2025-11-20 06:24:44,392 alphafold2_ptm_model_3_seed_000 recycle=0 pLDDT=93.3 pTM=0.922
+2025-11-20 06:25:28,007 alphafold2_ptm_model_3_seed_000 recycle=1 pLDDT=94.4 pTM=0.931 tol=0.27
+2025-11-20 06:26:11,509 alphafold2_ptm_model_3_seed_000 recycle=2 pLDDT=94.4 pTM=0.931 tol=0.127
+2025-11-20 06:26:54,968 alphafold2_ptm_model_3_seed_000 recycle=3 pLDDT=94.4 pTM=0.929 tol=0.0639
+2025-11-20 06:26:54,968 alphafold2_ptm_model_3_seed_000 took 174.1s (3 recycles)
+2025-11-20 06:27:38,844 alphafold2_ptm_model_4_seed_000 recycle=0 pLDDT=93.9 pTM=0.927
+2025-11-20 06:28:22,417 alphafold2_ptm_model_4_seed_000 recycle=1 pLDDT=94.8 pTM=0.932 tol=0.291
+2025-11-20 06:29:06,085 alphafold2_ptm_model_4_seed_000 recycle=2 pLDDT=94.8 pTM=0.931 tol=0.113
+2025-11-20 06:29:49,624 alphafold2_ptm_model_4_seed_000 recycle=3 pLDDT=94.8 pTM=0.932 tol=0.0512
+2025-11-20 06:29:49,625 alphafold2_ptm_model_4_seed_000 took 174.3s (3 recycles)
+2025-11-20 06:30:33,480 alphafold2_ptm_model_5_seed_000 recycle=0 pLDDT=93.3 pTM=0.924
+2025-11-20 06:31:17,290 alphafold2_ptm_model_5_seed_000 recycle=1 pLDDT=94.1 pTM=0.93 tol=0.293
+2025-11-20 06:32:00,861 alphafold2_ptm_model_5_seed_000 recycle=2 pLDDT=93.9 pTM=0.928 tol=0.186
+2025-11-20 06:32:44,414 alphafold2_ptm_model_5_seed_000 recycle=3 pLDDT=93.8 pTM=0.929 tol=0.0784
+2025-11-20 06:32:44,415 alphafold2_ptm_model_5_seed_000 took 174.4s (3 recycles)
+2025-11-20 06:32:44,778 reranking models by 'plddt' metric
+2025-11-20 06:33:16,480 Relaxation took 31.7s
+2025-11-20 06:33:16,480 rank_001_alphafold2_ptm_model_4_seed_000 pLDDT=94.8 pTM=0.932
+2025-11-20 06:33:47,723 Relaxation took 31.2s
+2025-11-20 06:33:47,724 rank_002_alphafold2_ptm_model_2_seed_000 pLDDT=94.6 pTM=0.93
+2025-11-20 06:34:18,761 Relaxation took 31.0s
+2025-11-20 06:34:18,761 rank_003_alphafold2_ptm_model_1_seed_000 pLDDT=94.4 pTM=0.927
+2025-11-20 06:34:48,323 Relaxation took 29.6s
+2025-11-20 06:34:48,323 rank_004_alphafold2_ptm_model_3_seed_000 pLDDT=94.4 pTM=0.929
+2025-11-20 06:35:20,395 Relaxation took 32.1s
+2025-11-20 06:35:20,395 rank_005_alphafold2_ptm_model_5_seed_000 pLDDT=93.8 pTM=0.929
+2025-11-20 06:35:21,860 Done
